@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoxrux Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="quiz-box">
+
+            <div class="logo">SHOXRUX<span>.</span></div>
+
+            <div id="start-screen">
+                <div class="icon">👑</div>
+                <h1>Meni qanchalik<br>bilasiz?</h1>
+                <p>Shoxrux haqida 10 ta savolga javob bering va bilimingizni sinab ko'ring!</p>
+                <button onclick="startQuiz()">Boshlash →</button>
+            </div>
+
+            <div id="quiz-screen" class="hidden">
+                <div class="top-info">
+                    <span id="question-number">Savol 1 / 10</span>
+                    <span id="score">Ball: 0</span>
+                </div>
+
+                <div class="progress">
+                    <div id="progress-bar"></div>
+                </div>
+
+                <h2 id="question">Savol</h2>
+
+                <div id="answers"></div>
+
+                <button id="next-btn" onclick="nextQuestion()" disabled>
+                    Keyingi savol →
+                </button>
+            </div>
+
+            <div id="result-screen" class="hidden">
+                <div class="icon">🏆</div>
+                <h1>Test yakunlandi!</h1>
+                <p>Sizning natijangiz:</p>
+                <div id="final-score">0 / 10</div>
+                <h3 id="result-text"></h3>
+                <button onclick="restartQuiz()">Qayta boshlash ↻</button>
+            </div>
+
+        </div>
+        <footer>© 2026 SHOXRUX | Barcha huquqlar himoyalangan</footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
